@@ -69,17 +69,17 @@ const theme = createTheme({
   
   palette: {
     mode: 'light',
-    // Cores primárias
+    // Cores primárias - Usando roxo/violeta do Figma
     primary: {
-      main: wcagColors.blue[700],
-      light: wcagColors.blue[400],
-      dark: wcagColors.blue[900],
-      contrastText: '#ffffff'
-    },
-    secondary: {
       main: wcagColors.purple[700],
       light: wcagColors.purple[400],
       dark: wcagColors.purple[900],
+      contrastText: '#ffffff'
+    },
+    secondary: {
+      main: wcagColors.blue[700],
+      light: wcagColors.blue[400],
+      dark: wcagColors.blue[900],
       contrastText: '#ffffff'
     },
     success: {
